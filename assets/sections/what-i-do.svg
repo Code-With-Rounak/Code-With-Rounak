@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="40" viewBox="0 0 800 40" role="img" aria-label="What I Do">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".8"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".8"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+<rect x="60" y="19.5" width="268" height="1" fill="url(#l)"/><rect x="472" y="19.5" width="268" height="1" fill="url(#r)"/>
+<circle cx="328" cy="20" r="2.5" fill="#8b5cf6"/><circle cx="472" cy="20" r="2.5" fill="#22d3ee"/>
+<text x="400" y="25" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#6b7399">WHAT I DO</text>
+</svg>

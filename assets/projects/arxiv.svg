@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="276" viewBox="0 0 400 276" role="img" aria-label="Ask arXiv: RAG Research Paper Q and A. 84,007 chunks indexed from 30,000 arXiv papers, answered with source citations.">
+<style>
+.k{font:700 11px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:2px;fill:#a78bfa}
+.h{font:700 22px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f6ff}
+.b{font:400 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#97a0c8}
+.m{font:600 11px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:1px;fill:#6b7399}
+.c{font:600 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d2ff}
+.chip{fill:#161c3a;stroke:#2b3470}
+.card{fill:#0c1127;stroke:#1c2548}
+.ibox{fill:#161b3d;stroke:#2a2f66}
+.ico{fill:none;stroke:#a78bfa;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pulse{animation:p 2.4s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes bl{0%,50%{opacity:1}51%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.pt{font:700 17px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f6ff}.big{font:800 30px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:-.5px;fill:url(#gr)}.lb{font:400 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#97a0c8}
+.grow{transform-box:fill-box;transform-origin:left;animation:gw 8s ease-out infinite}@keyframes gw{0%{transform:scaleX(0)}25%,90%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.bk{fill:#6d4fe0;animation:bk 6s ease-in-out infinite}@keyframes bk{0%,100%{opacity:.25}50%{opacity:1}}</style>
+<defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".6" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="bar2" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect x="8" y="8" width="384" height="260" rx="12" class="card"/><rect x="9" y="9" width="200" height="2" rx="1" fill="url(#bar)"/>
+<text x="28" y="40" class="k" style="font-size:10px">RAG · NLP</text><text x="372" y="40" class="m" text-anchor="end">NOV 2026 ↗</text>
+<text x="28" y="68" class="pt">Ask arXiv: RAG Research Paper Q&amp;A</text><text x="28" y="134" class="big">84,007</text>
+<text x="28" y="156" class="lb">chunks indexed from 30,000 arXiv papers,</text><text x="28" y="173" class="lb">answered with source citations</text>
+<path d="M44 198 H338" stroke="#2a2f66" stroke-width="1.5" fill="none"/><circle cx="44" cy="198" r="6" fill="#161b3d" stroke="#8b5cf6" stroke-width="1.6"/><text x="44" y="222" class="m" text-anchor="middle" style="font-size:9.5px;letter-spacing:.5px">PAPERS</text><circle cx="142" cy="198" r="6" fill="#161b3d" stroke="#8b5cf6" stroke-width="1.6"/><text x="142" y="222" class="m" text-anchor="middle" style="font-size:9.5px;letter-spacing:.5px">CHUNKS</text><circle cx="240" cy="198" r="6" fill="#161b3d" stroke="#8b5cf6" stroke-width="1.6"/><text x="240" y="222" class="m" text-anchor="middle" style="font-size:9.5px;letter-spacing:.5px">EMBED</text><circle cx="338" cy="198" r="6" fill="#161b3d" stroke="#8b5cf6" stroke-width="1.6"/><text x="338" y="222" class="m" text-anchor="middle" style="font-size:9.5px;letter-spacing:.5px">RETRIEVE</text><circle r="3" fill="#22d3ee"><animateMotion dur="3s" repeatCount="indefinite" path="M44,198 H338"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/></circle><circle r="3" fill="#a78bfa"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M44,198 H338"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle><g transform="translate(28,236)"><rect class="chip" x="0" width="57" height="22" rx="11"/><text x="29" y="15" class="c" text-anchor="middle">Python</text><rect class="chip" x="63" width="76" height="22" rx="11"/><text x="101" y="15" class="c" text-anchor="middle">LangChain</text><rect class="chip" x="145" width="70" height="22" rx="11"/><text x="180" y="15" class="c" text-anchor="middle">ChromaDB</text><rect class="chip" x="221" width="70" height="22" rx="11"/><text x="255" y="15" class="c" text-anchor="middle">Groq API</text></g>
+</svg>

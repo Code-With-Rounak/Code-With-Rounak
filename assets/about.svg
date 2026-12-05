@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="236" viewBox="0 0 800 236" role="img" aria-label="About Rounak Bose, AI/ML practitioner and BCA graduate. Focus: deep learning, NLP and RAG, and AI security. Teaching: Ai Pothonpathan, free AI/ML education in Bengali and English. Education: BCA 2025, Burdwan Institute of Management and Computer Science.">
+<style>
+.k{font:700 11px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:2px;fill:#a78bfa}
+.h{font:700 22px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f6ff}
+.b{font:400 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#97a0c8}
+.m{font:600 11px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:1px;fill:#6b7399}
+.c{font:600 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d2ff}
+.chip{fill:#161c3a;stroke:#2b3470}
+.card{fill:#0c1127;stroke:#1c2548}
+.ibox{fill:#161b3d;stroke:#2a2f66}
+.ico{fill:none;stroke:#a78bfa;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pulse{animation:p 2.4s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes bl{0%,50%{opacity:1}51%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.mono{font:700 26px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f6ff}.v{font:500 13.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#dfe4ff}
+.ring{animation:spin 12s linear infinite;transform-origin:56px 56px}@keyframes spin{to{transform:rotate(360deg)}}</style>
+<defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".6" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#1e1b4b" stop-opacity=".2"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<g transform="translate(8,8)"><rect class="card" width="784" height="220" rx="12"/><rect x="1" y="1" width="260" height="2" rx="1" fill="url(#bar)"/>
+<circle cx="56" cy="56" r="27" fill="#1e1b4b"/><circle class="ring" cx="56" cy="56" r="30" fill="none" stroke="url(#rg)" stroke-width="2"/>
+<text x="56" y="65.5" class="mono" text-anchor="middle">RB</text><circle class="pulse" cx="77" cy="77" r="5" fill="#22d3ee" stroke="#0c1127" stroke-width="2.5"/>
+<text x="102" y="52" class="h" style="font-size:24px">Rounak Bose</text><text x="102" y="74" class="k">AI/ML PRACTITIONER · BCA GRADUATE</text>
+<text x="28" y="124" class="b">I build end-to-end AI projects: CNNs,</text><text x="28" y="146" class="b">retrieval-augmented generation and</text><text x="28" y="168" class="b">adversarial robustness, then teach what</text><text x="28" y="190" class="b">I learn, for free.</text>
+<rect x="404" y="28" width="1" height="164" fill="#1c2548"/>
+<g transform="translate(430,22)"><rect class="ibox" width="34" height="34" rx="9"/><path class="ico" d="M17 7 L19.6 14.4 L27 17 L19.6 19.6 L17 27 L14.4 19.6 L7 17 L14.4 14.4 Z"/><text x="50" y="12" class="k">FOCUS</text><text x="50" y="30" class="v">Deep learning, NLP / RAG and</text><text x="50" y="48" class="v">AI security (adversarial ML)</text></g>
+<g transform="translate(430,88)"><rect class="ibox" width="34" height="34" rx="9"/><path class="ico" d="M6 14 L17 9 L28 14 L17 19 Z M11 17 V22 Q17 26 23 22 V17"/><text x="50" y="12" class="k">TEACHING</text><text x="50" y="30" class="v">Ai Pothonpathan: free AI/ML</text><text x="50" y="48" class="v">education in Bengali and English</text></g>
+<g transform="translate(430,154)"><rect class="ibox" width="34" height="34" rx="9"/><path class="ico" d="M9 9 H25 V25 H9 Z M13 14 H21 M13 18 H21 M13 22 H18"/><text x="50" y="12" class="k">EDUCATION</text><text x="50" y="30" class="v">BCA 2025, Burdwan Institute of</text><text x="50" y="48" class="v">Management &amp; Computer Science</text></g>
+</g>
+</svg>
