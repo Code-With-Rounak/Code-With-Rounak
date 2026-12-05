@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-label="Neural Commits: a model training on 41 GitHub contributions from the last year, 8 active days">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-label="Neural Commits: a model training on 44 GitHub contributions from the last year, 9 active days">
 <style>
 .k{font:700 11px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:2px;fill:#a78bfa}
 .h{font:700 22px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f6ff}
@@ -15,7 +15,7 @@
 @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
 @keyframes beam{0%{transform:translateX(0);opacity:1}60%{transform:translateX(728px);opacity:1}60.1%,100%{opacity:0;transform:translateX(728px)}}
 @keyframes bar{0%{transform:scaleX(0)}60%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
-@keyframes syn{0%,60%{stroke-dashoffset:342;opacity:0}61%{opacity:.7}78%{stroke-dashoffset:0;opacity:.7}85%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes syn{0%,60%{stroke-dashoffset:399;opacity:0}61%{opacity:.7}78%{stroke-dashoffset:0;opacity:.7}85%,100%{stroke-dashoffset:0;opacity:0}}
 @keyframes node{0%,60%{opacity:0}66%{opacity:1}72%,82%{opacity:.85}85%,100%{opacity:0}}
 @keyframes run{0%,59.9%{opacity:1}60%,100%{opacity:0}}
 @keyframes done{0%,59.9%{opacity:0}60%,85%{opacity:1}100%{opacity:0}}
@@ -32,7 +32,7 @@
 <g transform="translate(36,28)"><rect class="ibox" width="40" height="40" rx="10"/><circle cx="12" cy="13" r="2.4" fill="#8b5cf6"/><circle cx="28" cy="13" r="2.4" fill="#8b5cf6"/><circle class="pulse" cx="20" cy="28" r="2.8" fill="#22d3ee"/><path class="ico" d="M12 13 L20 28 L28 13 M12 13 H28"/></g>
 <text x="92" y="44" class="k">MODEL.TRAIN(COMMITS=@CODE-WITH-ROUNAK)</text>
 <text x="92" y="66" class="h">Neural Commits</text>
-<text x="764" y="44" class="m" text-anchor="end">53 WEEKS · 41 CONTRIBUTIONS</text>
+<text x="764" y="44" class="m" text-anchor="end">53 WEEKS · 44 CONTRIBUTIONS</text>
 <text x="36" y="102" class="b">A tiny model trains on my GitHub year: a beam sweeps the grid, active days fire, and my</text>
 <text x="36" y="122" class="b">strongest days link into a synapse. Refreshed daily.</text>
 <rect x="36.0" y="144.0" width="10.7" height="10.7" rx="2" fill="#141a33"><title>2025-11-30: 0</title></rect>
@@ -405,12 +405,12 @@
 <rect x="750.3" y="185.2" width="10.7" height="10.7" rx="2" fill="#141a33"><title>2026-12-02: 0</title></rect>
 <rect x="750.3" y="198.9" width="10.7" height="10.7" rx="2" fill="#141a33"><title>2026-12-03: 0</title></rect>
 <rect x="750.3" y="212.7" width="10.7" height="10.7" rx="2" fill="#141a33"><title>2026-12-04: 0</title></rect>
-<rect x="750.3" y="226.4" width="10.7" height="10.7" rx="2" fill="#141a33"><title>2026-12-05: 0</title></rect>
-<path class="syn" d="M577.1,176.8 L577.1,190.6 L659.5,218.0 L686.9,218.0 L700.7,190.6 L728.1,163.1 L728.1,231.8 L741.9,176.8" style="stroke-dasharray:342 4342;stroke-dashoffset:342"/><circle class="node" cx="577.1" cy="176.8" r="2.6" opacity="0"/><circle class="node" cx="577.1" cy="190.6" r="2.6" opacity="0"/><circle class="node" cx="659.5" cy="218.0" r="2.6" opacity="0"/><circle class="node" cx="686.9" cy="218.0" r="2.6" opacity="0"/><circle class="node" cx="700.7" cy="190.6" r="2.6" opacity="0"/><circle class="node" cx="728.1" cy="163.1" r="2.6" opacity="0"/><circle class="node" cx="728.1" cy="231.8" r="2.6" opacity="0"/><circle class="node" cx="741.9" cy="176.8" r="2.6" opacity="0"/>
+<rect class="c l1" x="750.3" y="226.4" width="10.7" height="10.7" rx="2" style="animation-delay:5.88s"><title>2026-12-05: 3</title></rect>
+<path class="syn" d="M577.1,176.8 L577.1,190.6 L659.5,218.0 L686.9,218.0 L700.7,190.6 L728.1,163.1 L728.1,231.8 L741.9,176.8 L755.6,231.8" style="stroke-dasharray:399 4399;stroke-dashoffset:399"/><circle class="node" cx="577.1" cy="176.8" r="2.6" opacity="0"/><circle class="node" cx="577.1" cy="190.6" r="2.6" opacity="0"/><circle class="node" cx="659.5" cy="218.0" r="2.6" opacity="0"/><circle class="node" cx="686.9" cy="218.0" r="2.6" opacity="0"/><circle class="node" cx="700.7" cy="190.6" r="2.6" opacity="0"/><circle class="node" cx="728.1" cy="163.1" r="2.6" opacity="0"/><circle class="node" cx="728.1" cy="231.8" r="2.6" opacity="0"/><circle class="node" cx="741.9" cy="176.8" r="2.6" opacity="0"/><circle class="node" cx="755.6" cy="231.8" r="2.6" opacity="0"/>
 <g clip-path="url(#grid)"><g class="beam"><rect x="6" y="138" width="32" height="98.2" fill="url(#g)"/><rect x="37" y="138" width="1.5" height="98.2" fill="#c4b5fd"/></g></g>
 <rect x="36" y="262" width="728" height="4" rx="2" fill="#1c2548"/>
 <rect class="bar" x="36" y="262" width="728" height="4" rx="2" fill="url(#bar)"/>
-<text x="36" y="288" class="m run">TRAINING… READING 8 ACTIVE DAYS</text>
+<text x="36" y="288" class="m run">TRAINING… READING 9 ACTIVE DAYS</text>
 <text x="36" y="288" class="m done"><tspan class="ok">✓</tspan> TRAINED · BEST STREAK 2 DAYS · PEAK 13 IN A DAY</text>
 <text x="764" y="288" class="m" text-anchor="end">NEXT EPOCH: TOMORROW</text>
 </svg>
