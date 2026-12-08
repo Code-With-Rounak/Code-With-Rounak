@@ -401,6 +401,7 @@
 <rect class="c l1" x="736.5" y="226.4" width="10.7" height="10.7" rx="2" style="animation-delay:5.77s"><title>2026-12-05: 3</title></rect>
 <rect x="750.3" y="144.0" width="10.7" height="10.7" rx="2" fill="#141a33"><title>2026-12-06: 0</title></rect>
 <rect x="750.3" y="157.7" width="10.7" height="10.7" rx="2" fill="#141a33"><title>2026-12-07: 0</title></rect>
+<rect x="750.3" y="171.5" width="10.7" height="10.7" rx="2" fill="#141a33"><title>2026-12-08: 0</title></rect>
 <path class="syn" d="M563.3,176.8 L563.3,190.6 L645.7,218.0 L673.2,218.0 L686.9,190.6 L714.4,163.1 L714.4,231.8 L728.1,176.8 L741.9,231.8" style="stroke-dasharray:399 4399;stroke-dashoffset:399"/><circle class="node" cx="563.3" cy="176.8" r="2.6" opacity="0"/><circle class="node" cx="563.3" cy="190.6" r="2.6" opacity="0"/><circle class="node" cx="645.7" cy="218.0" r="2.6" opacity="0"/><circle class="node" cx="673.2" cy="218.0" r="2.6" opacity="0"/><circle class="node" cx="686.9" cy="190.6" r="2.6" opacity="0"/><circle class="node" cx="714.4" cy="163.1" r="2.6" opacity="0"/><circle class="node" cx="714.4" cy="231.8" r="2.6" opacity="0"/><circle class="node" cx="728.1" cy="176.8" r="2.6" opacity="0"/><circle class="node" cx="741.9" cy="231.8" r="2.6" opacity="0"/>
 <g clip-path="url(#grid)"><g class="beam"><rect x="6" y="138" width="32" height="98.2" fill="url(#g)"/><rect x="37" y="138" width="1.5" height="98.2" fill="#c4b5fd"/></g></g>
 <rect x="36" y="262" width="728" height="4" rx="2" fill="#1c2548"/>
